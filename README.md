@@ -1,5 +1,10 @@
 <p align="center"><img width="100%" alt="İsmail Samurkaş. I build ground vehicles that drive themselves, and apps people can use." src="./assets/banner.svg"></p>
 
+<p>
+<a href="https://www.linkedin.com/in/ismail-samurka%C5%9F-6a566820a/"><img height="36" alt="LinkedIn: İsmail Samurkaş" src="./assets/link-linkedin.svg"></a>
+<a href="https://www.instagram.com/ismail_smrk"><img height="36" alt="Instagram: @ismail_smrk" src="./assets/link-instagram.svg"></a>
+</p>
+
 Computer Engineering student at Karabük University, Türkiye, working on autonomous ground vehicles.
 
 *Türkçe: Karabük Üniversitesi'nde bilgisayar mühendisliği öğrencisiyim, otonom kara araçları geliştiriyorum.*
@@ -35,4 +40,4 @@ Computer Engineering student at Karabük University, Türkiye, working on autono
 <a href="https://github.com/samurkas/Kanyon-Izi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kanyon-dark.svg"><img width="400" alt="Kanyon İzi: offline canyon rally game" src="./assets/kanyon-light.svg"></picture></a>
 <a href="https://github.com/samurkas/fogwatch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/fogwatch-dark.svg"><img width="400" alt="Fogwatch: real-time lighthouse tactics game" src="./assets/fogwatch-light.svg"></picture></a>
 
-[Website](https://ismailsamurkas.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/ismail-samurka%C5%9F-6a566820a/)
+[Website](https://ismailsamurkas.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/ismail-samurka%C5%9F-6a566820a/) · [Instagram](https://www.instagram.com/ismail_smrk)
