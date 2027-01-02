@@ -34,7 +34,7 @@ Computer Engineering student at Karabük University, Türkiye, working on autono
 #### Selected projects
 
 <a href="https://github.com/samurkas/MrNot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mrnot-dark.svg"><img width="400" alt="MrNot: notes, tasks and shared team notebooks for Android" src="./assets/mrnot-light.svg"></picture></a>
-<a href="https://github.com/samurkas/line-segmentation-serit_takibi-IGVC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lane-dark.svg"><img width="400" alt="IGVC lane tracking with YOLOv8 and OpenCV" src="./assets/lane-light.svg"></picture></a>
+<a href="https://github.com/samurkas/line-segmentation-serit_takibi-IGVC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lane-dark.svg"><img width="400" alt="IGVC lane tracking with a YOLO segmentation model and OpenCV" src="./assets/lane-light.svg"></picture></a>
 <a href="https://github.com/samurkas/UGV-control-station"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ugv-dark.svg"><img width="400" alt="UGV control station in Python and PyQt5" src="./assets/ugv-light.svg"></picture></a>
 <a href="https://github.com/samurkas/Radio_Avcisi_Mobil_app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/radio-dark.svg"><img width="400" alt="Radyo Avcısı: guess the country of a live radio station" src="./assets/radio-light.svg"></picture></a>
 <a href="https://github.com/samurkas/Kanyon-Izi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kanyon-dark.svg"><img width="400" alt="Kanyon İzi: offline canyon rally game" src="./assets/kanyon-light.svg"></picture></a>
